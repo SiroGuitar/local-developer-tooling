@@ -100,6 +100,10 @@ The same wrong evidence selection on TEST-01 occurred in both modes: evidence E2
 
 The proposed acceptance gate is at least 30/32 objective checks, 7/8 fully correct tasks and every critical check passing in each mode, no loss of baseline correctness, at least four overlapping pairs, and >=1.15x correct-task goodput before considering promotion. More repeated trials and fault-injection cases would still be required. No new production deployment, paid call, actual customer transaction, or commercial earnings are claimed.
 
+## Follow-up: reliability remediation
+
+[Typed test-plan reliability contract](test-plan-contract/) narrows generation to a candidate ID, handles citations in deterministic code, and bypasses the model entirely when inputs are already structured. The known regression and seven fresh development cases all passed in both lanes (1.79x observed correct-task goodput); an independent natural-language holdout and queue integration remain outstanding. The original broader benchmark is preserved unchanged.
+
 ## What this case demonstrates
 
 - Local LLM serving and resource/latency measurement, including the difference between aggregate tokens and fully correct outputs.

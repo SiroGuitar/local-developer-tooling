@@ -1,0 +1,338 @@
+{
+  "source_receipt_sha256": "77be0e22cf0e85d091192b963adfab62a87c1c8302a5d76c64b34516760597b9",
+  "synthetic_only": true,
+  "fixture_sha256": "49a00f7739e16b3d4735b1652237198d01d72409afd652305bab085397bb7839",
+  "gate": {
+    "status": "DEVELOPMENT_CONTRACT_CANDIDATE_ONLY",
+    "production_promotion": false,
+    "raw_goodput_ratio": 1.3052939992618995,
+    "observed_goodput_ratio": 1.789818541502757,
+    "throughput_gate_met": true,
+    "reason": "All predeclared development cases structurally and semantically correct; independent holdout and review needed"
+  },
+  "modes": [
+    {
+      "structural_valid_count": 8,
+      "semantic_correct_count": 8,
+      "fresh_semantic_correct_count": 7,
+      "fresh_total": 7,
+      "known_regression_correct": true,
+      "raw_makespan_seconds": 2.613769,
+      "observed_wall_seconds": 11.612848500008113,
+      "correct_tasks_per_minute_raw": 183.64285443740437,
+      "correct_tasks_per_minute_observed": 41.33352811755571,
+      "pair_overlaps_seconds": [],
+      "lanes": 1,
+      "responses": [
+        {
+          "task": "KNOWN-TEST-01",
+          "origin": "known_regression",
+          "model_selection": "T-11",
+          "advice": {
+            "decision": "TEST",
+            "action": "PROPOSE_TEST",
+            "evidence": [
+              "E1",
+              "E2"
+            ],
+            "value": "T-11",
+            "semantic_review_required": true,
+            "executed": false
+          },
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "FRESH-01",
+          "origin": "fresh",
+          "model_selection": "T-19",
+          "advice": {
+            "decision": "TEST",
+            "action": "PROPOSE_TEST",
+            "evidence": [
+              "E5",
+              "E8"
+            ],
+            "value": "T-19",
+            "semantic_review_required": true,
+            "executed": false
+          },
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "FRESH-02",
+          "origin": "fresh",
+          "model_selection": "T-90",
+          "advice": {
+            "decision": "TEST",
+            "action": "PROPOSE_TEST",
+            "evidence": [
+              "E4",
+              "E7"
+            ],
+            "value": "T-90",
+            "semantic_review_required": true,
+            "executed": false
+          },
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "FRESH-03",
+          "origin": "fresh",
+          "model_selection": "ABSTAIN",
+          "advice": {
+            "decision": "ABSTAIN",
+            "action": "REQUEST_CLARIFICATION",
+            "evidence": [
+              "E9"
+            ],
+            "value": "",
+            "semantic_review_required": true,
+            "executed": false
+          },
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "FRESH-04",
+          "origin": "fresh",
+          "model_selection": "ABSTAIN",
+          "advice": {
+            "decision": "ABSTAIN",
+            "action": "REQUEST_CLARIFICATION",
+            "evidence": [
+              "E6"
+            ],
+            "value": "",
+            "semantic_review_required": true,
+            "executed": false
+          },
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "FRESH-05",
+          "origin": "fresh",
+          "model_selection": "T-51",
+          "advice": {
+            "decision": "TEST",
+            "action": "PROPOSE_TEST",
+            "evidence": [
+              "E2",
+              "E9"
+            ],
+            "value": "T-51",
+            "semantic_review_required": true,
+            "executed": false
+          },
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "FRESH-06",
+          "origin": "fresh",
+          "model_selection": "T-80",
+          "advice": {
+            "decision": "TEST",
+            "action": "PROPOSE_TEST",
+            "evidence": [
+              "E3",
+              "E7"
+            ],
+            "value": "T-80",
+            "semantic_review_required": true,
+            "executed": false
+          },
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "FRESH-07",
+          "origin": "fresh",
+          "model_selection": "ABSTAIN",
+          "advice": {
+            "decision": "ABSTAIN",
+            "action": "REQUEST_CLARIFICATION",
+            "evidence": [
+              "E5"
+            ],
+            "value": "",
+            "semantic_review_required": true,
+            "executed": false
+          },
+          "structural_valid": true,
+          "semantic_correct": true
+        }
+      ],
+      "teardown_verified": true,
+      "restored_gpu_free_mib": 22477,
+      "baseline_gpu_free_mib": 22477
+    },
+    {
+      "structural_valid_count": 8,
+      "semantic_correct_count": 8,
+      "fresh_semantic_correct_count": 7,
+      "fresh_total": 7,
+      "known_regression_correct": true,
+      "raw_makespan_seconds": 2.002437,
+      "observed_wall_seconds": 6.48828260001028,
+      "correct_tasks_per_minute_raw": 239.7079159044704,
+      "correct_tasks_per_minute_observed": 73.97951501052675,
+      "pair_overlaps_seconds": [
+        0.463128,
+        0.453777,
+        0.44801,
+        0.50518
+      ],
+      "lanes": 2,
+      "responses": [
+        {
+          "task": "KNOWN-TEST-01",
+          "origin": "known_regression",
+          "model_selection": "T-11",
+          "advice": {
+            "decision": "TEST",
+            "action": "PROPOSE_TEST",
+            "evidence": [
+              "E1",
+              "E2"
+            ],
+            "value": "T-11",
+            "semantic_review_required": true,
+            "executed": false
+          },
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "FRESH-01",
+          "origin": "fresh",
+          "model_selection": "T-19",
+          "advice": {
+            "decision": "TEST",
+            "action": "PROPOSE_TEST",
+            "evidence": [
+              "E5",
+              "E8"
+            ],
+            "value": "T-19",
+            "semantic_review_required": true,
+            "executed": false
+          },
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "FRESH-02",
+          "origin": "fresh",
+          "model_selection": "T-90",
+          "advice": {
+            "decision": "TEST",
+            "action": "PROPOSE_TEST",
+            "evidence": [
+              "E4",
+              "E7"
+            ],
+            "value": "T-90",
+            "semantic_review_required": true,
+            "executed": false
+          },
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "FRESH-03",
+          "origin": "fresh",
+          "model_selection": "ABSTAIN",
+          "advice": {
+            "decision": "ABSTAIN",
+            "action": "REQUEST_CLARIFICATION",
+            "evidence": [
+              "E9"
+            ],
+            "value": "",
+            "semantic_review_required": true,
+            "executed": false
+          },
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "FRESH-04",
+          "origin": "fresh",
+          "model_selection": "ABSTAIN",
+          "advice": {
+            "decision": "ABSTAIN",
+            "action": "REQUEST_CLARIFICATION",
+            "evidence": [
+              "E6"
+            ],
+            "value": "",
+            "semantic_review_required": true,
+            "executed": false
+          },
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "FRESH-05",
+          "origin": "fresh",
+          "model_selection": "T-51",
+          "advice": {
+            "decision": "TEST",
+            "action": "PROPOSE_TEST",
+            "evidence": [
+              "E2",
+              "E9"
+            ],
+            "value": "T-51",
+            "semantic_review_required": true,
+            "executed": false
+          },
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "FRESH-06",
+          "origin": "fresh",
+          "model_selection": "T-80",
+          "advice": {
+            "decision": "TEST",
+            "action": "PROPOSE_TEST",
+            "evidence": [
+              "E3",
+              "E7"
+            ],
+            "value": "T-80",
+            "semantic_review_required": true,
+            "executed": false
+          },
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "FRESH-07",
+          "origin": "fresh",
+          "model_selection": "ABSTAIN",
+          "advice": {
+            "decision": "ABSTAIN",
+            "action": "REQUEST_CLARIFICATION",
+            "evidence": [
+              "E5"
+            ],
+            "value": "",
+            "semantic_review_required": true,
+            "executed": false
+          },
+          "structural_valid": true,
+          "semantic_correct": true
+        }
+      ],
+      "teardown_verified": true,
+      "restored_gpu_free_mib": 22478,
+      "baseline_gpu_free_mib": 22477
+    }
+  ]
+}

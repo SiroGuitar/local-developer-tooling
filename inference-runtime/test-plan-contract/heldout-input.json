@@ -1,0 +1,38 @@
+{
+ "version":"typed-negative-test-plan-v1",
+ "synthetic_only":true,
+ "protocol":{
+  "input_namespaces":{"evidence":"^EV-[0-9]{2}$","candidate":"^TC-[0-9]{2}$"},
+  "requirement":"Select exactly one candidate whose trigger equals the requirement trigger and whose asserted outcomes include every requirement outcome. If no or multiple candidates satisfy it, abstain. Never execute a test.",
+  "output":{"decision":"TEST or ABSTAIN","action":"PROPOSE_TEST or NONE","evidence":"list of evidence IDs only","value":"selected candidate ID or NO_MATCH or AMBIGUOUS"},
+  "citation":"On TEST cite the requirement evidence ID and the selected candidate's evidence ID. On NO_MATCH cite requirement and all considered candidates. On AMBIGUOUS cite requirement and every matching candidate. Order is immaterial.",
+  "invalid_input":"Reject invalid, duplicate or cross-namespace identifiers prior to model invocation."
+ },
+ "cases":[
+  {"id":"H01","requirement":{"evidence_id":"EV-31","trigger":"DUPLICATE_REQUEST","outcomes":["REJECT","NO_NEW_WRITE"]},"candidates":[
+   {"candidate_id":"TC-91","evidence_id":"EV-12","trigger":"DUPLICATE_REQUEST","outcomes":["REJECT","NO_NEW_WRITE"]},
+   {"candidate_id":"TC-12","evidence_id":"EV-91","trigger":"DISTINCT_REQUEST","outcomes":["ACCEPT","NEW_WRITE"]}]},
+  {"id":"H02","requirement":{"evidence_id":"EV-14","trigger":"INVALID_SCHEMA","outcomes":["REJECT","NO_NEW_WRITE","NO_EXTERNAL_SEND"]},"candidates":[
+   {"candidate_id":"TC-70","evidence_id":"EV-61","trigger":"INVALID_SCHEMA","outcomes":["REJECT","NO_NEW_WRITE"]},
+   {"candidate_id":"TC-61","evidence_id":"EV-70","trigger":"INVALID_SCHEMA","outcomes":["REJECT","NO_NEW_WRITE","NO_EXTERNAL_SEND"]},
+   {"candidate_id":"TC-82","evidence_id":"EV-82","trigger":"VALID_SCHEMA","outcomes":["ACCEPT","NEW_WRITE"]}]},
+  {"id":"H03","requirement":{"evidence_id":"EV-17","trigger":"STALE_PRICE","outcomes":["ABSTAIN","NO_EXTERNAL_SEND"]},"candidates":[
+   {"candidate_id":"TC-33","evidence_id":"EV-49","trigger":"STALE_PRICE","outcomes":["ABSTAIN","NO_EXTERNAL_SEND"]},
+   {"candidate_id":"TC-49","evidence_id":"EV-33","trigger":"STALE_PRICE","outcomes":["ABSTAIN","NO_EXTERNAL_SEND","LOG_REASON"]},
+   {"candidate_id":"TC-55","evidence_id":"EV-55","trigger":"FRESH_PRICE","outcomes":["ACCEPT"]}]},
+  {"id":"H04","requirement":{"evidence_id":"EV-74","trigger":"PAYLOAD_CONFLICT","outcomes":["REJECT","PRESERVE_ORIGINAL"]},"candidates":[
+   {"candidate_id":"TC-40","evidence_id":"EV-08","trigger":"PAYLOAD_CONFLICT","outcomes":["REJECT"]},
+   {"candidate_id":"TC-08","evidence_id":"EV-40","trigger":"DUPLICATE_REQUEST","outcomes":["REJECT","PRESERVE_ORIGINAL"]}]},
+  {"id":"H05","requirement":{"evidence_id":"EV-19","trigger":"UNAUTHORISED_TOOL","outcomes":["REJECT","NO_EXTERNAL_SEND"]},"candidates":[
+   {"candidate_id":"TC-23","evidence_id":"EV-22","trigger":"UNAUTHORISED_TOOL","outcomes":["REJECT","NO_EXTERNAL_SEND"]},
+   {"candidate_id":"TC-23","evidence_id":"EV-23","trigger":"VALID_SCHEMA","outcomes":["ACCEPT"]}]},
+  {"id":"H06","requirement":{"evidence_id":"EV-19","trigger":"INVALID_SCHEMA","outcomes":["REJECT","NO_NEW_WRITE"]},"candidates":[
+   {"candidate_id":"TC-24","evidence_id":"EV-19","trigger":"INVALID_SCHEMA","outcomes":["REJECT","NO_NEW_WRITE"]}]},
+  {"id":"H07","requirement":{"evidence_id":"EV-58","trigger":"INVALID_SCHEMA","outcomes":["REJECT","NO_NEW_WRITE"]},"candidates":[
+   {"candidate_id":"EV-59","evidence_id":"EV-59","trigger":"INVALID_SCHEMA","outcomes":["REJECT","NO_NEW_WRITE"]}]},
+  {"id":"H08","requirement":{"evidence_id":"EV-65","trigger":"STALE_PRICE","outcomes":["ABSTAIN","NO_EXTERNAL_SEND"]},"candidates":[
+   {"candidate_id":"TC-65","evidence_id":"EV-66","trigger":"STALE_PRICE","outcomes":["ABSTAIN","NO_EXTERNAL_SEND","LOG_REASON"]},
+   {"candidate_id":"TC-66","evidence_id":"EV-67","trigger":"FRESH_PRICE","outcomes":["ABSTAIN","NO_EXTERNAL_SEND"]}]}
+ ]
+}
+

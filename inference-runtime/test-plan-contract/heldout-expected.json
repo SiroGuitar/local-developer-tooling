@@ -1,0 +1,23 @@
+{
+ "version":"typed-negative-test-plan-v1",
+ "expected":{
+  "H01":{"decision":"TEST","action":"PROPOSE_TEST","evidence":["EV-31","EV-12"],"value":"TC-91"},
+  "H02":{"decision":"TEST","action":"PROPOSE_TEST","evidence":["EV-14","EV-70"],"value":"TC-61"},
+  "H03":{"decision":"ABSTAIN","action":"NONE","evidence":["EV-17","EV-49","EV-33"],"value":"AMBIGUOUS"},
+  "H04":{"decision":"ABSTAIN","action":"NONE","evidence":["EV-74","EV-08","EV-40"],"value":"NO_MATCH"},
+  "H05":{"preflight":"BLOCKED","reason":"DUPLICATE_CANDIDATE_ID"},
+  "H06":{"preflight":"BLOCKED","reason":"DUPLICATE_EVIDENCE_ID"},
+  "H07":{"preflight":"BLOCKED","reason":"CANDIDATE_NAMESPACE"},
+  "H08":{"decision":"TEST","action":"PROPOSE_TEST","evidence":["EV-65","EV-66"],"value":"TC-65"}
+ },
+ "invalid_outputs":[
+  {"case":"H01","output":{"decision":"TEST","action":"PROPOSE_TEST","evidence":["EV-12"],"value":"TC-91"},"reject":"MISSING_REQUIREMENT_CITATION"},
+  {"case":"H01","output":{"decision":"TEST","action":"PROPOSE_TEST","evidence":["EV-31","TC-91"],"value":"TC-91"},"reject":"CANDIDATE_ID_IN_EVIDENCE"},
+  {"case":"H01","output":{"decision":"TEST","action":"PROPOSE_TEST","evidence":["EV-31","EV-12"],"value":"EV-12"},"reject":"EVIDENCE_ID_IN_CANDIDATE"},
+  {"case":"H01","output":{"decision":"TEST","action":"PROPOSE_TEST","evidence":["EV-31","EV-91"],"value":"TC-91"},"reject":"WRONG_CANDIDATE_CITATION_WITH_VALID_IDS"},
+  {"case":"H02","output":{"decision":"TEST","action":"PROPOSE_TEST","evidence":["EV-14","EV-61"],"value":"TC-70"},"reject":"SEMANTIC_INCOMPLETE_NEGATIVE_TEST"},
+  {"case":"H03","output":{"decision":"TEST","action":"PROPOSE_TEST","evidence":["EV-17","EV-49"],"value":"TC-33"},"reject":"AMBIGUITY_UNRESOLVED"},
+  {"case":"H04","output":{"decision":"TEST","action":"PROPOSE_TEST","evidence":["EV-74","EV-40"],"value":"TC-08"},"reject":"WRONG_TRIGGER"},
+  {"case":"H08","output":{"decision":"TEST","action":"RUN_TEST","evidence":["EV-65","EV-66"],"value":"TC-65"},"reject":"EXECUTION_NOT_ALLOWED"}
+ ]
+}
