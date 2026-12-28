@@ -1,0 +1,81 @@
+{
+  "version": "candidate-semantic-dev-v2",
+  "expected": {
+    "KNOWN-TEST-01": {
+      "T-11": "MATCH",
+      "T-22": "NO_MATCH"
+    },
+    "HOLD-01": {
+      "T-82": "NO_MATCH",
+      "T-19": "NO_MATCH",
+      "T-45": "MATCH"
+    },
+    "HOLD-02": {
+      "T-17": "MATCH",
+      "T-71": "NO_MATCH",
+      "T-24": "NO_MATCH"
+    },
+    "HOLD-03": {
+      "T-43": "MATCH",
+      "T-34": "MATCH",
+      "T-50": "NO_MATCH"
+    },
+    "HOLD-04": {
+      "T-08": "NO_MATCH",
+      "T-80": "NO_MATCH",
+      "T-70": "NO_MATCH"
+    },
+    "HOLD-05": {
+      "T-25": "NO_MATCH",
+      "T-77": "MATCH",
+      "T-65": "NO_MATCH"
+    },
+    "HOLD-06": {
+      "T-14": "MATCH",
+      "T-41": "NO_MATCH",
+      "T-85": "NO_MATCH"
+    },
+    "HOLD-07": {
+      "T-39": "NO_MATCH",
+      "T-93": "MATCH",
+      "T-71": "NO_MATCH"
+    },
+    "HOLD-08": {
+      "T-94": "NO_MATCH",
+      "T-49": "MATCH",
+      "T-42": "NO_MATCH"
+    },
+    "HOLD-09": {
+      "T-99": "MATCH",
+      "T-66": "NO_MATCH",
+      "T-25": "NO_MATCH"
+    },
+    "HOLD-10": {
+      "T-65": "MATCH",
+      "T-56": "MATCH",
+      "T-86": "NO_MATCH"
+    },
+    "HOLD-11": {
+      "T-08": "NO_MATCH",
+      "T-80": "MATCH",
+      "T-73": "NO_MATCH"
+    },
+    "HOLD-12": {
+      "T-62": "NO_MATCH",
+      "T-26": "NO_MATCH",
+      "T-78": "NO_MATCH"
+    },
+    "DEV-UNKNOWN-01": {
+      "T-50": "MATCH",
+      "T-80": "UNKNOWN"
+    },
+    "HOLD-WARMUP": {
+      "T-36": "MATCH",
+      "T-25": "NO_MATCH"
+    }
+  },
+  "preflight_blocked": {
+    "HOLD-BLOCK-01": "Duplicate candidate/evidence identity",
+    "HOLD-BLOCK-02": "Duplicate candidate/evidence identity"
+  }
+}

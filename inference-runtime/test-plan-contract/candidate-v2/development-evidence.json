@@ -1,0 +1,704 @@
+{
+  "synthetic_only": true,
+  "source_receipt_sha256": "99b7b061502507ec8cccaab7484d25a62c95043ca142b37a75a42741ee15002e",
+  "input_sha256": "8eb59a649ab40528862bd38788d43e9a086a10a6008ae64b1918621a603b3bd5",
+  "expected_sha256": "c482b584df649ba803c4196369c3b77c38b01ea485e50be410638a026150e12c",
+  "preflight_blocked": {
+    "HOLD-BLOCK-01": "Duplicate candidate/evidence identity",
+    "HOLD-BLOCK-02": "Duplicate candidate/evidence identity"
+  },
+  "gate": {
+    "status": "NO_PROMOTION",
+    "reason": "Development candidate or completed-task semantic error"
+  },
+  "generation_budget_used_seconds": 109.0987513,
+  "modes": [
+    {
+      "candidate_structural_valid_count": 40,
+      "candidate_semantic_correct_count": 39,
+      "completed_tasks": 14,
+      "task_semantic_correct_count": 13,
+      "correct_tasks_per_minute_raw": 47.25919968484173,
+      "correct_tasks_per_minute_observed": 11.584120073551205,
+      "pair_overlaps_seconds": [],
+      "lanes": 1,
+      "responses": [
+        {
+          "task": "KNOWN-TEST-01/T-11",
+          "fixture_id": "KNOWN-TEST-01",
+          "candidate_id": "T-11",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "KNOWN-TEST-01/T-22",
+          "fixture_id": "KNOWN-TEST-01",
+          "candidate_id": "T-22",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-01/T-82",
+          "fixture_id": "HOLD-01",
+          "candidate_id": "T-82",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-01/T-19",
+          "fixture_id": "HOLD-01",
+          "candidate_id": "T-19",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-01/T-45",
+          "fixture_id": "HOLD-01",
+          "candidate_id": "T-45",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-02/T-17",
+          "fixture_id": "HOLD-02",
+          "candidate_id": "T-17",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-02/T-71",
+          "fixture_id": "HOLD-02",
+          "candidate_id": "T-71",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-02/T-24",
+          "fixture_id": "HOLD-02",
+          "candidate_id": "T-24",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-03/T-43",
+          "fixture_id": "HOLD-03",
+          "candidate_id": "T-43",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-03/T-34",
+          "fixture_id": "HOLD-03",
+          "candidate_id": "T-34",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-03/T-50",
+          "fixture_id": "HOLD-03",
+          "candidate_id": "T-50",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-04/T-08",
+          "fixture_id": "HOLD-04",
+          "candidate_id": "T-08",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-04/T-80",
+          "fixture_id": "HOLD-04",
+          "candidate_id": "T-80",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-04/T-70",
+          "fixture_id": "HOLD-04",
+          "candidate_id": "T-70",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-05/T-25",
+          "fixture_id": "HOLD-05",
+          "candidate_id": "T-25",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-05/T-77",
+          "fixture_id": "HOLD-05",
+          "candidate_id": "T-77",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-05/T-65",
+          "fixture_id": "HOLD-05",
+          "candidate_id": "T-65",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-06/T-14",
+          "fixture_id": "HOLD-06",
+          "candidate_id": "T-14",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-06/T-41",
+          "fixture_id": "HOLD-06",
+          "candidate_id": "T-41",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-06/T-85",
+          "fixture_id": "HOLD-06",
+          "candidate_id": "T-85",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-07/T-39",
+          "fixture_id": "HOLD-07",
+          "candidate_id": "T-39",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-07/T-93",
+          "fixture_id": "HOLD-07",
+          "candidate_id": "T-93",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-07/T-71",
+          "fixture_id": "HOLD-07",
+          "candidate_id": "T-71",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-08/T-94",
+          "fixture_id": "HOLD-08",
+          "candidate_id": "T-94",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-08/T-49",
+          "fixture_id": "HOLD-08",
+          "candidate_id": "T-49",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-08/T-42",
+          "fixture_id": "HOLD-08",
+          "candidate_id": "T-42",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-09/T-99",
+          "fixture_id": "HOLD-09",
+          "candidate_id": "T-99",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-09/T-66",
+          "fixture_id": "HOLD-09",
+          "candidate_id": "T-66",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-09/T-25",
+          "fixture_id": "HOLD-09",
+          "candidate_id": "T-25",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-10/T-65",
+          "fixture_id": "HOLD-10",
+          "candidate_id": "T-65",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-10/T-56",
+          "fixture_id": "HOLD-10",
+          "candidate_id": "T-56",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-10/T-86",
+          "fixture_id": "HOLD-10",
+          "candidate_id": "T-86",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-11/T-08",
+          "fixture_id": "HOLD-11",
+          "candidate_id": "T-08",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-11/T-80",
+          "fixture_id": "HOLD-11",
+          "candidate_id": "T-80",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-11/T-73",
+          "fixture_id": "HOLD-11",
+          "candidate_id": "T-73",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-12/T-62",
+          "fixture_id": "HOLD-12",
+          "candidate_id": "T-62",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-12/T-26",
+          "fixture_id": "HOLD-12",
+          "candidate_id": "T-26",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-12/T-78",
+          "fixture_id": "HOLD-12",
+          "candidate_id": "T-78",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "DEV-UNKNOWN-01/T-50",
+          "fixture_id": "DEV-UNKNOWN-01",
+          "candidate_id": "T-50",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "DEV-UNKNOWN-01/T-80",
+          "fixture_id": "DEV-UNKNOWN-01",
+          "candidate_id": "T-80",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": false
+        }
+      ],
+      "teardown_verified": true
+    },
+    {
+      "candidate_structural_valid_count": 40,
+      "candidate_semantic_correct_count": 39,
+      "completed_tasks": 14,
+      "task_semantic_correct_count": 13,
+      "correct_tasks_per_minute_raw": 68.62717495354468,
+      "correct_tasks_per_minute_observed": 21.442357981137192,
+      "pair_overlaps_seconds": [
+        0.532262,
+        0.570082,
+        0.547335,
+        0.553099,
+        0.553502,
+        0.573153,
+        0.540063,
+        0.553573,
+        0.582816,
+        0.535907,
+        0.549509,
+        0.54042,
+        0.540961,
+        0.543119,
+        0.522318,
+        0.511767,
+        0.555945,
+        0.542693,
+        0.536861,
+        0.571415
+      ],
+      "lanes": 2,
+      "responses": [
+        {
+          "task": "KNOWN-TEST-01/T-11",
+          "fixture_id": "KNOWN-TEST-01",
+          "candidate_id": "T-11",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "KNOWN-TEST-01/T-22",
+          "fixture_id": "KNOWN-TEST-01",
+          "candidate_id": "T-22",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-01/T-82",
+          "fixture_id": "HOLD-01",
+          "candidate_id": "T-82",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-01/T-19",
+          "fixture_id": "HOLD-01",
+          "candidate_id": "T-19",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-01/T-45",
+          "fixture_id": "HOLD-01",
+          "candidate_id": "T-45",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-02/T-17",
+          "fixture_id": "HOLD-02",
+          "candidate_id": "T-17",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-02/T-71",
+          "fixture_id": "HOLD-02",
+          "candidate_id": "T-71",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-02/T-24",
+          "fixture_id": "HOLD-02",
+          "candidate_id": "T-24",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-03/T-43",
+          "fixture_id": "HOLD-03",
+          "candidate_id": "T-43",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-03/T-34",
+          "fixture_id": "HOLD-03",
+          "candidate_id": "T-34",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-03/T-50",
+          "fixture_id": "HOLD-03",
+          "candidate_id": "T-50",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-04/T-08",
+          "fixture_id": "HOLD-04",
+          "candidate_id": "T-08",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-04/T-80",
+          "fixture_id": "HOLD-04",
+          "candidate_id": "T-80",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-04/T-70",
+          "fixture_id": "HOLD-04",
+          "candidate_id": "T-70",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-05/T-25",
+          "fixture_id": "HOLD-05",
+          "candidate_id": "T-25",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-05/T-77",
+          "fixture_id": "HOLD-05",
+          "candidate_id": "T-77",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-05/T-65",
+          "fixture_id": "HOLD-05",
+          "candidate_id": "T-65",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-06/T-14",
+          "fixture_id": "HOLD-06",
+          "candidate_id": "T-14",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-06/T-41",
+          "fixture_id": "HOLD-06",
+          "candidate_id": "T-41",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-06/T-85",
+          "fixture_id": "HOLD-06",
+          "candidate_id": "T-85",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-07/T-39",
+          "fixture_id": "HOLD-07",
+          "candidate_id": "T-39",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-07/T-93",
+          "fixture_id": "HOLD-07",
+          "candidate_id": "T-93",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-07/T-71",
+          "fixture_id": "HOLD-07",
+          "candidate_id": "T-71",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-08/T-94",
+          "fixture_id": "HOLD-08",
+          "candidate_id": "T-94",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-08/T-49",
+          "fixture_id": "HOLD-08",
+          "candidate_id": "T-49",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-08/T-42",
+          "fixture_id": "HOLD-08",
+          "candidate_id": "T-42",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-09/T-99",
+          "fixture_id": "HOLD-09",
+          "candidate_id": "T-99",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-09/T-66",
+          "fixture_id": "HOLD-09",
+          "candidate_id": "T-66",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-09/T-25",
+          "fixture_id": "HOLD-09",
+          "candidate_id": "T-25",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-10/T-65",
+          "fixture_id": "HOLD-10",
+          "candidate_id": "T-65",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-10/T-56",
+          "fixture_id": "HOLD-10",
+          "candidate_id": "T-56",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-10/T-86",
+          "fixture_id": "HOLD-10",
+          "candidate_id": "T-86",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-11/T-08",
+          "fixture_id": "HOLD-11",
+          "candidate_id": "T-08",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-11/T-80",
+          "fixture_id": "HOLD-11",
+          "candidate_id": "T-80",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-11/T-73",
+          "fixture_id": "HOLD-11",
+          "candidate_id": "T-73",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-12/T-62",
+          "fixture_id": "HOLD-12",
+          "candidate_id": "T-62",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-12/T-26",
+          "fixture_id": "HOLD-12",
+          "candidate_id": "T-26",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "HOLD-12/T-78",
+          "fixture_id": "HOLD-12",
+          "candidate_id": "T-78",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "DEV-UNKNOWN-01/T-50",
+          "fixture_id": "DEV-UNKNOWN-01",
+          "candidate_id": "T-50",
+          "verdict": "MATCH",
+          "structural_valid": true,
+          "semantic_correct": true
+        },
+        {
+          "task": "DEV-UNKNOWN-01/T-80",
+          "fixture_id": "DEV-UNKNOWN-01",
+          "candidate_id": "T-80",
+          "verdict": "NO_MATCH",
+          "structural_valid": true,
+          "semantic_correct": false
+        }
+      ],
+      "teardown_verified": true
+    }
+  ]
+}

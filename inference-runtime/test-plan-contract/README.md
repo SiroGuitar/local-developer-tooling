@@ -32,3 +32,7 @@ A separate evaluator authored twelve new scored cases, two malformed duplicate-i
 In parallel, a separate local SQLite integration pilot passed 21/21 offline tests for durable deduplication, concurrent leases, cancellation and recovery, stale result fencing, and resource/semantic gates. The synthetic CLI run accepted two deterministic results and quarantined one structurally valid but semantically unverified advisory. One mock worker call, zero actual model calls or external actions. Logical lease capacity is not a guarantee of OS process termination after expiry; no production rollout. The implementation is not published in this extract.
 
 Next investigate candidate-by-candidate semantic assessment with deterministic uniqueness and abstention; evaluate against new independent data.
+
+## Candidate-level revision
+
+[Candidate-by-candidate contract v2](candidate-v2/) corrected both previously exposed ambiguity failures; 39/40 candidate labels and 13/14 fully correct development tasks in both lanes. One uncertainty classification still failed. The independent new holdout is still sealed; no promotion.
