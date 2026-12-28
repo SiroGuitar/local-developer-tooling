@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-28",
+  "hardware": "RTX 4090 24 GB",
+  "model": "Qwen3.6 27B Q4_K_M",
+  "context_tokens": 16384,
+  "policy_tests": 13,
+  "model_benchmarks": [
+    {
+      "run": "fixture-baseline.jsonl",
+      "status": "PASS",
+      "model_invoked": false,
+      "external_writes": 0,
+      "mode": "fixture",
+      "seconds": 1.454,
+      "evidence": [
+        {
+          "id": "T2",
+          "text": "Budget: £75 fixed.",
+          "source": "https://fixture.webkompas.invalid/jobs/invoice/"
+        },
+        {
+          "id": "T3",
+          "text": "Deliver: one CSV and an exception report.",
+          "source": "https://fixture.webkompas.invalid/jobs/invoice/"
+        }
+      ],
+      "live_get_count": 0,
+      "paid_api_cost": 0
+    },
+    {
+      "run": "own-baseline-v2.jsonl",
+      "status": "PASS",
+      "model_invoked": false,
+      "external_writes": 0,
+      "mode": "own",
+      "seconds": 1.756,
+      "evidence": [
+        {
+          "id": "T5",
+          "text": "Blank Sky",
+          "source": "https://webkompas.co.uk/work/"
+        },
+        {
+          "id": "T11",
+          "text": "Oak Cottage Independent School",
+          "source": "https://webkompas.co.uk/work/"
+        }
+      ],
+      "live_get_count": 2,
+      "paid_api_cost": 0
+    },
+    {
+      "run": "fixture-model-v1.jsonl",
+      "status": "PASS",
+      "model_invoked": true,
+      "external_writes": 0,
+      "mode": "fixture",
+      "seconds": 25.269,
+      "evidence": [
+        {
+          "id": "T2",
+          "text": "Budget: £75 fixed.",
+          "source": "https://fixture.webkompas.invalid/jobs/invoice/"
+        },
+        {
+          "id": "T3",
+          "text": "Deliver: one CSV and an exception report.",
+          "source": "https://fixture.webkompas.invalid/jobs/invoice/"
+        }
+      ],
+      "live_get_count": 0,
+      "paid_api_cost": 0,
+      "model_steps": [
+        {
+          "phase": "navigate",
+          "action": {
+            "action": "follow",
+            "ids": [
+              "L1"
+            ]
+          },
+          "tokens": 21,
+          "seconds": 10.091,
+          "unload_verified": true
+        },
+        {
+          "phase": "extract",
+          "action": {
+            "action": "extract",
+            "ids": [
+              "T2",
+              "T3"
+            ]
+          },
+          "tokens": 33,
+          "seconds": 10.226,
+          "unload_verified": true
+        }
+      ]
+    },
+    {
+      "run": "own-model-v1.jsonl",
+      "status": "BLOCKED",
+      "model_invoked": false,
+      "external_writes": 0,
+      "reason": "Other heavy workload or ambiguous Ollama process present"
+    },
+    {
+      "run": "own-model-v2.jsonl",
+      "status": "PASS",
+      "model_invoked": true,
+      "external_writes": 0,
+      "mode": "own",
+      "seconds": 25.406,
+      "evidence": [
+        {
+          "id": "T11",
+          "text": "Oak Cottage Independent School",
+          "source": "https://webkompas.co.uk/work/"
+        },
+        {
+          "id": "T5",
+          "text": "Blank Sky",
+          "source": "https://webkompas.co.uk/work/"
+        }
+      ],
+      "live_get_count": 2,
+      "paid_api_cost": 0,
+      "model_steps": [
+        {
+          "phase": "navigate",
+          "action": {
+            "action": "follow",
+            "ids": [
+              "L1"
+            ]
+          },
+          "tokens": 21,
+          "seconds": 10.018,
+          "unload_verified": true
+        },
+        {
+          "phase": "extract",
+          "action": {
+            "action": "extract",
+            "ids": [
+              "T11",
+              "T5"
+            ]
+          },
+          "tokens": 34,
+          "seconds": 10.101,
+          "unload_verified": true
+        }
+      ]
+    }
+  ],
+  "scope": "two known-answer tasks; not general browser benchmark"
+}

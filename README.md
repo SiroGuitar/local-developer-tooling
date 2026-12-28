@@ -28,3 +28,7 @@ The query ranks `release-checks.md` first and returns the two matching terms. Fi
 ## Regression evidence
 
 [The private adapter case](case.md) describes the failing test and the isolated fix at the interface level. Tests used only fake clients. The adapter and any work involving real integrations remain private. An appropriate next step for retrieval is a larger held-back query set and a comparison between keyword and embedding approaches using the same synthetic documents.
+
+## Restricted local browser worker
+
+[Engineering case study and reproducible fixture](browser-worker/README.md): AI-assisted, read-only LLM navigation with deterministic action admission, 13 policy tests, measured local-model results and a retained preflight failure.
