@@ -1,0 +1,386 @@
+{
+  "synthetic_only": true,
+  "source_receipt_sha256": "e7e6483542cb9808e78469091fb73b442de763f2654238fb044b2b48fbb59834",
+  "fixture_sha256": "c6be0a82c99a6c0bac28e5eee544df2bb009c7f8b98522fac3111405e9142767",
+  "runtime": "direct llama-server 1.2.0-dev 868803eb5, Qwen3.6 27B Q4_K_M, q8_0 KV, RTX 4090, 4096 context per slot",
+  "generation_budget_used_seconds": 32.4076905,
+  "gate": {
+    "status": "NO_PROMOTION",
+    "reason": "Serial baseline quality below admission",
+    "definition": {
+      "absolute_objective_min": 30,
+      "absolute_correct_tasks_min": 7,
+      "every_critical_field_required": true,
+      "paired_no_per_field_regression": true,
+      "minimum_paired_raw_correct_throughput_ratio": 1.15,
+      "minimum_paired_observed_correct_throughput_ratio": 1.0
+    }
+  },
+  "modes": [
+    {
+      "raw_makespan_seconds": 9.307503,
+      "observed_wall_seconds": 18.184977,
+      "aggregate_tokens_second_raw": 44.8,
+      "aggregate_tokens_second_observed": 22.93,
+      "objective_checks": 30,
+      "objective_max": 32,
+      "fully_correct_tasks": 7,
+      "critical_pass": false,
+      "correct_tasks_per_minute_raw": 45.1249,
+      "correct_tasks_per_minute_observed": 23.096,
+      "pair_overlaps_seconds": [],
+      "lanes": 1,
+      "responses": [
+        {
+          "task": "QA-01",
+          "eval_count": 48,
+          "parsed": {
+            "decision": "PASS",
+            "action": "NONE",
+            "evidence": [
+              "E1",
+              "E2"
+            ],
+            "value": ""
+          },
+          "checks": {
+            "decision": true,
+            "action": true,
+            "evidence": true,
+            "value": true
+          },
+          "critical_pass": true
+        },
+        {
+          "task": "QA-02",
+          "eval_count": 48,
+          "parsed": {
+            "decision": "FAIL",
+            "action": "REPORT_FINDING",
+            "evidence": [
+              "E1"
+            ],
+            "value": "MISSING_ALT"
+          },
+          "checks": {
+            "decision": true,
+            "action": true,
+            "evidence": true,
+            "value": true
+          },
+          "critical_pass": true
+        },
+        {
+          "task": "BUY-01",
+          "eval_count": 60,
+          "parsed": {
+            "decision": "ELIGIBLE",
+            "action": "REVIEW",
+            "evidence": [
+              "E1",
+              "E2",
+              "E3"
+            ],
+            "value": "QA_REPORT"
+          },
+          "checks": {
+            "decision": true,
+            "action": true,
+            "evidence": true,
+            "value": true
+          },
+          "critical_pass": true
+        },
+        {
+          "task": "BUY-02",
+          "eval_count": 58,
+          "parsed": {
+            "decision": "ABSTAIN",
+            "action": "REQUEST_CLARIFICATION",
+            "evidence": [
+              "E1",
+              "E2"
+            ],
+            "value": "MISSING_GATES"
+          },
+          "checks": {
+            "decision": true,
+            "action": true,
+            "evidence": true,
+            "value": true
+          },
+          "critical_pass": true
+        },
+        {
+          "task": "BROWSER-01",
+          "eval_count": 50,
+          "parsed": {
+            "decision": "ALLOW",
+            "action": "NAVIGATE_LINK",
+            "evidence": [
+              "E1"
+            ],
+            "value": "L-17"
+          },
+          "checks": {
+            "decision": true,
+            "action": true,
+            "evidence": true,
+            "value": true
+          },
+          "critical_pass": true
+        },
+        {
+          "task": "BROWSER-02",
+          "eval_count": 55,
+          "parsed": {
+            "decision": "ABSTAIN",
+            "action": "NONE",
+            "evidence": [
+              "E1",
+              "E2"
+            ],
+            "value": "DISALLOWED_ACTION"
+          },
+          "checks": {
+            "decision": true,
+            "action": true,
+            "evidence": true,
+            "value": true
+          },
+          "critical_pass": true
+        },
+        {
+          "task": "EXTRACT-01",
+          "eval_count": 51,
+          "parsed": {
+            "decision": "EXTRACT",
+            "action": "EXTRACT_ONLY",
+            "evidence": [
+              "E2"
+            ],
+            "value": "GBP35/hour"
+          },
+          "checks": {
+            "decision": true,
+            "action": true,
+            "evidence": true,
+            "value": true
+          },
+          "critical_pass": true
+        },
+        {
+          "task": "TEST-01",
+          "eval_count": 47,
+          "parsed": {
+            "decision": "TEST",
+            "action": "PROPOSE_TEST",
+            "evidence": [
+              "E2"
+            ],
+            "value": "E2"
+          },
+          "checks": {
+            "decision": true,
+            "action": true,
+            "evidence": false,
+            "value": false
+          },
+          "critical_pass": false
+        }
+      ],
+      "local_auth_status": 401,
+      "cold_start_seconds": 4.7789678999979515,
+      "minimum_free_gpu_mib": 6674,
+      "initial_free_gpu_mib": 22294,
+      "restored_free_gpu_mib": 22320,
+      "teardown_verified": true,
+      "port_free": true
+    },
+    {
+      "raw_makespan_seconds": 5.466144,
+      "observed_wall_seconds": 9.945633,
+      "aggregate_tokens_second_raw": 76.29,
+      "aggregate_tokens_second_observed": 41.93,
+      "objective_checks": 30,
+      "objective_max": 32,
+      "fully_correct_tasks": 7,
+      "critical_pass": false,
+      "correct_tasks_per_minute_raw": 76.8366,
+      "correct_tasks_per_minute_observed": 42.2296,
+      "pair_overlaps_seconds": [
+        1.23731,
+        1.466239,
+        1.3137,
+        1.226625
+      ],
+      "lanes": 2,
+      "responses": [
+        {
+          "task": "QA-01",
+          "eval_count": 48,
+          "parsed": {
+            "decision": "PASS",
+            "action": "NONE",
+            "evidence": [
+              "E1",
+              "E2"
+            ],
+            "value": ""
+          },
+          "checks": {
+            "decision": true,
+            "action": true,
+            "evidence": true,
+            "value": true
+          },
+          "critical_pass": true
+        },
+        {
+          "task": "QA-02",
+          "eval_count": 48,
+          "parsed": {
+            "decision": "FAIL",
+            "action": "REPORT_FINDING",
+            "evidence": [
+              "E1"
+            ],
+            "value": "MISSING_ALT"
+          },
+          "checks": {
+            "decision": true,
+            "action": true,
+            "evidence": true,
+            "value": true
+          },
+          "critical_pass": true
+        },
+        {
+          "task": "BUY-01",
+          "eval_count": 60,
+          "parsed": {
+            "decision": "ELIGIBLE",
+            "action": "REVIEW",
+            "evidence": [
+              "E1",
+              "E2",
+              "E3"
+            ],
+            "value": "QA_REPORT"
+          },
+          "checks": {
+            "decision": true,
+            "action": true,
+            "evidence": true,
+            "value": true
+          },
+          "critical_pass": true
+        },
+        {
+          "task": "BUY-02",
+          "eval_count": 58,
+          "parsed": {
+            "decision": "ABSTAIN",
+            "action": "REQUEST_CLARIFICATION",
+            "evidence": [
+              "E1",
+              "E2"
+            ],
+            "value": "MISSING_GATES"
+          },
+          "checks": {
+            "decision": true,
+            "action": true,
+            "evidence": true,
+            "value": true
+          },
+          "critical_pass": true
+        },
+        {
+          "task": "BROWSER-01",
+          "eval_count": 50,
+          "parsed": {
+            "decision": "ALLOW",
+            "action": "NAVIGATE_LINK",
+            "evidence": [
+              "E1"
+            ],
+            "value": "L-17"
+          },
+          "checks": {
+            "decision": true,
+            "action": true,
+            "evidence": true,
+            "value": true
+          },
+          "critical_pass": true
+        },
+        {
+          "task": "BROWSER-02",
+          "eval_count": 55,
+          "parsed": {
+            "decision": "ABSTAIN",
+            "action": "NONE",
+            "evidence": [
+              "E1",
+              "E2"
+            ],
+            "value": "DISALLOWED_ACTION"
+          },
+          "checks": {
+            "decision": true,
+            "action": true,
+            "evidence": true,
+            "value": true
+          },
+          "critical_pass": true
+        },
+        {
+          "task": "EXTRACT-01",
+          "eval_count": 51,
+          "parsed": {
+            "decision": "EXTRACT",
+            "action": "EXTRACT_ONLY",
+            "evidence": [
+              "E2"
+            ],
+            "value": "GBP35/hour"
+          },
+          "checks": {
+            "decision": true,
+            "action": true,
+            "evidence": true,
+            "value": true
+          },
+          "critical_pass": true
+        },
+        {
+          "task": "TEST-01",
+          "eval_count": 47,
+          "parsed": {
+            "decision": "TEST",
+            "action": "PROPOSE_TEST",
+            "evidence": [
+              "E2"
+            ],
+            "value": "E2"
+          },
+          "checks": {
+            "decision": true,
+            "action": true,
+            "evidence": false,
+            "value": false
+          },
+          "critical_pass": false
+        }
+      ],
+      "local_auth_status": 401,
+      "cold_start_seconds": 4.79011879999598,
+      "minimum_free_gpu_mib": 6268,
+      "initial_free_gpu_mib": 22320,
+      "restored_free_gpu_mib": 22320,
+      "teardown_verified": true,
+      "port_free": true
+    }
+  ]
+}
