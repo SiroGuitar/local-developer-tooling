@@ -24,3 +24,11 @@ python -B -m unittest -v
 ```
 
 [Recorded development results](development-evidence.json). No production promotion, queue integration, commercial earnings or generalised natural-language accuracy are claimed.
+
+## Independent natural-language holdout and queue pilot
+
+A separate evaluator authored twelve new scored cases, two malformed duplicate-identity cases, and an unscored warmup, with expected selections frozen before generation. The first launch stopped before generation due to a CLI variable shadowing bug; the corrected launcher ran the identical input and answer files. 11 offline tests included a regression test through the actual CLI entry point. The single-lane holdout yielded 12/12 structurally valid outputs, but only **10/12 semantic selections** were correct. HOLD-03 and HOLD-10 each had two valid candidates; the model selected one when the contract required abstention. Two malformed inputs were blocked before generation; resource teardown passed. The serial quality gate withheld paired testing. These are measured results, not a pass. [Inputs](nl-holdout-input.json), [frozen expected](nl-holdout-expected.json), [recorded results](nl-holdout-evidence.json).
+
+In parallel, a separate local SQLite integration pilot passed 21/21 offline tests for durable deduplication, concurrent leases, cancellation and recovery, stale result fencing, and resource/semantic gates. The synthetic CLI run accepted two deterministic results and quarantined one structurally valid but semantically unverified advisory. One mock worker call, zero actual model calls or external actions. Logical lease capacity is not a guarantee of OS process termination after expiry; no production rollout. The implementation is not published in this extract.
+
+Next investigate candidate-by-candidate semantic assessment with deterministic uniqueness and abstention; evaluate against new independent data.

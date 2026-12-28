@@ -102,7 +102,7 @@ The proposed acceptance gate is at least 30/32 objective checks, 7/8 fully corre
 
 ## Follow-up: reliability remediation
 
-[Typed test-plan reliability contract](test-plan-contract/) narrows generation to a candidate ID, handles citations in deterministic code, and bypasses the model entirely when inputs are already structured. The known regression and seven fresh development cases all passed in both lanes (1.79x observed correct-task goodput); an independent natural-language holdout and queue integration remain outstanding. The original broader benchmark is preserved unchanged.
+[Typed test-plan reliability contract](test-plan-contract/) narrows generation to a candidate ID, handles citations in deterministic code, and bypasses the model entirely when inputs are already structured. The known regression and seven fresh development cases all passed in both lanes (1.79x observed correct-task goodput); a separate independent natural-language holdout then scored 10/12 (both failures on ambiguity), and the isolated queue pilot passed 21 offline tests with a mock worker. No production rollout or real worker integration. The original broader benchmark is preserved unchanged.
 
 ## What this case demonstrates
 

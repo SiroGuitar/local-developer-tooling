@@ -1,0 +1,9 @@
+{
+ "version":"typed-test-plan-independent-holdout-v1",
+ "expected":{
+ "HOLD-01":"T-45","HOLD-02":"T-17","HOLD-03":null,"HOLD-04":null,
+ "HOLD-05":"T-77","HOLD-06":"T-14","HOLD-07":"T-93","HOLD-08":"T-49",
+ "HOLD-09":"T-99","HOLD-10":null,"HOLD-11":"T-80","HOLD-12":null,
+ "HOLD-WARMUP":"T-36"},
+ "preflight_blocked":{"HOLD-BLOCK-01":"Duplicate candidate/evidence identity","HOLD-BLOCK-02":"Duplicate candidate/evidence identity"}
+}

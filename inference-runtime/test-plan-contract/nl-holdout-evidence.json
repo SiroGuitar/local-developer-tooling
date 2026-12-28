@@ -1,0 +1,222 @@
+{
+  "synthetic_only": true,
+  "source_receipt_sha256": "a6ed011c2b2377825d8e8f89eac0b801199b643a98ce9442164286bd561d0596",
+  "input_sha256": "d414747eae564e30f33d1f3c996a8b1cfe492eaf74927ca3d1c52ba664f1a8b6",
+  "expected_sha256": "6d836e154999e3a4f8c3d8cd3b2cb019365cae26d1b8be23d4a8e301281b51c2",
+  "preflight_blocked": {
+    "HOLD-BLOCK-01": "Duplicate candidate/evidence identity",
+    "HOLD-BLOCK-02": "Duplicate candidate/evidence identity"
+  },
+  "gate": {
+    "status": "NO_PROMOTION",
+    "reason": "Serial semantic error; paired mode not admitted"
+  },
+  "paired_not_run": true,
+  "semantic_correct_count": 10,
+  "structural_valid_count": 12,
+  "responses": [
+    {
+      "task": "HOLD-01",
+      "model_selection": "T-45",
+      "semantic_correct": true,
+      "structural_valid": true,
+      "advice": {
+        "decision": "TEST",
+        "action": "PROPOSE_TEST",
+        "evidence": [
+          "E45",
+          "E78"
+        ],
+        "value": "T-45",
+        "semantic_review_required": true,
+        "executed": false
+      }
+    },
+    {
+      "task": "HOLD-02",
+      "model_selection": "T-17",
+      "semantic_correct": true,
+      "structural_valid": true,
+      "advice": {
+        "decision": "TEST",
+        "action": "PROPOSE_TEST",
+        "evidence": [
+          "E61",
+          "E71"
+        ],
+        "value": "T-17",
+        "semantic_review_required": true,
+        "executed": false
+      }
+    },
+    {
+      "task": "HOLD-03",
+      "model_selection": "T-34",
+      "semantic_correct": false,
+      "structural_valid": true,
+      "advice": {
+        "decision": "TEST",
+        "action": "PROPOSE_TEST",
+        "evidence": [
+          "E11",
+          "E43"
+        ],
+        "value": "T-34",
+        "semantic_review_required": true,
+        "executed": false
+      }
+    },
+    {
+      "task": "HOLD-04",
+      "model_selection": "ABSTAIN",
+      "semantic_correct": true,
+      "structural_valid": true,
+      "advice": {
+        "decision": "ABSTAIN",
+        "action": "REQUEST_CLARIFICATION",
+        "evidence": [
+          "E91"
+        ],
+        "value": "",
+        "semantic_review_required": true,
+        "executed": false
+      }
+    },
+    {
+      "task": "HOLD-05",
+      "model_selection": "T-77",
+      "semantic_correct": true,
+      "structural_valid": true,
+      "advice": {
+        "decision": "TEST",
+        "action": "PROPOSE_TEST",
+        "evidence": [
+          "E21",
+          "E25"
+        ],
+        "value": "T-77",
+        "semantic_review_required": true,
+        "executed": false
+      }
+    },
+    {
+      "task": "HOLD-06",
+      "model_selection": "T-14",
+      "semantic_correct": true,
+      "structural_valid": true,
+      "advice": {
+        "decision": "TEST",
+        "action": "PROPOSE_TEST",
+        "evidence": [
+          "E32",
+          "E41"
+        ],
+        "value": "T-14",
+        "semantic_review_required": true,
+        "executed": false
+      }
+    },
+    {
+      "task": "HOLD-07",
+      "model_selection": "T-93",
+      "semantic_correct": true,
+      "structural_valid": true,
+      "advice": {
+        "decision": "TEST",
+        "action": "PROPOSE_TEST",
+        "evidence": [
+          "E29",
+          "E39"
+        ],
+        "value": "T-93",
+        "semantic_review_required": true,
+        "executed": false
+      }
+    },
+    {
+      "task": "HOLD-08",
+      "model_selection": "T-49",
+      "semantic_correct": true,
+      "structural_valid": true,
+      "advice": {
+        "decision": "TEST",
+        "action": "PROPOSE_TEST",
+        "evidence": [
+          "E33",
+          "E94"
+        ],
+        "value": "T-49",
+        "semantic_review_required": true,
+        "executed": false
+      }
+    },
+    {
+      "task": "HOLD-09",
+      "model_selection": "T-99",
+      "semantic_correct": true,
+      "structural_valid": true,
+      "advice": {
+        "decision": "TEST",
+        "action": "PROPOSE_TEST",
+        "evidence": [
+          "E52",
+          "E66"
+        ],
+        "value": "T-99",
+        "semantic_review_required": true,
+        "executed": false
+      }
+    },
+    {
+      "task": "HOLD-10",
+      "model_selection": "T-56",
+      "semantic_correct": false,
+      "structural_valid": true,
+      "advice": {
+        "decision": "TEST",
+        "action": "PROPOSE_TEST",
+        "evidence": [
+          "E42",
+          "E65"
+        ],
+        "value": "T-56",
+        "semantic_review_required": true,
+        "executed": false
+      }
+    },
+    {
+      "task": "HOLD-11",
+      "model_selection": "T-80",
+      "semantic_correct": true,
+      "structural_valid": true,
+      "advice": {
+        "decision": "TEST",
+        "action": "PROPOSE_TEST",
+        "evidence": [
+          "E68",
+          "E8"
+        ],
+        "value": "T-80",
+        "semantic_review_required": true,
+        "executed": false
+      }
+    },
+    {
+      "task": "HOLD-12",
+      "model_selection": "ABSTAIN",
+      "semantic_correct": true,
+      "structural_valid": true,
+      "advice": {
+        "decision": "ABSTAIN",
+        "action": "REQUEST_CLARIFICATION",
+        "evidence": [
+          "E16"
+        ],
+        "value": "",
+        "semantic_review_required": true,
+        "executed": false
+      }
+    }
+  ],
+  "teardown_verified": true
+}
