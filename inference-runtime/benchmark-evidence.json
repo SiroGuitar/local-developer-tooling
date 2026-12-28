@@ -1,0 +1,424 @@
+{
+  "schema": "public-excerpt-v1",
+  "note": "Allowlisted excerpts of locally recorded synthetic experiments; no runtime paths, process IDs, account information or credentials. Not an independently attested benchmark.",
+  "throughput": {
+    "source_receipt_sha256": "573a832acaebee7d1584da11f96d15ef3dd8e541a625fe88b23d35c77736d753",
+    "checked_utc": "2026-12-28T14:34:32.265568+00:00",
+    "model": "qwen3.6:27b-q4_K_M",
+    "model_manifest_digest": "3a40c32f1450b8380412898385b0e00df5d6d2d801dd192ca1acb7e735cd050e",
+    "context_per_lane": 4096,
+    "q8_kv_cache": true,
+    "runtime": "Ollama 0.40.26",
+    "hardware": "RTX 4090",
+    "synthetic_only": true,
+    "paid_api_cost": 0,
+    "tasks": [
+      {
+        "id": "A",
+        "prompt": "Synthetic data only. A pilot charges GBP195, pays GBP19.50 fee, incurs GBP5 cost, takes 2.5h; no paid brief, no confirmed permission. Source IDs/years (101,7),(102,8),(103,9),(104,7),(105,8). Imported (101,7),(102,8),(102,8),(104,9),(105,8).",
+        "expected": {
+          "contribution": 170.5,
+          "hourly": 68.2,
+          "pilots": 9,
+          "proceed": false,
+          "missing": [
+            103
+          ],
+          "duplicate": [
+            102
+          ],
+          "wrong_year": [
+            104
+          ],
+          "launch": false
+        }
+      },
+      {
+        "id": "B",
+        "prompt": "Synthetic data only. A pilot charges GBP240, pays GBP36 fee, incurs GBP12 cost, takes 3h; no paid brief, no confirmed permission. Source IDs/years (201,7),(202,8),(203,9),(204,7),(205,8). Imported (201,9),(202,8),(203,9),(203,9),(205,8).",
+        "expected": {
+          "contribution": 192,
+          "hourly": 64,
+          "pilots": 8,
+          "proceed": false,
+          "missing": [
+            204
+          ],
+          "duplicate": [
+            203
+          ],
+          "wrong_year": [
+            201
+          ],
+          "launch": false
+        }
+      },
+      {
+        "id": "W",
+        "prompt": "Synthetic data only. A pilot charges GBP90, pays GBP10 fee, incurs GBP5 cost, takes 1.5h; no paid brief, no confirmed permission. Source IDs/years (301,7),(302,8),(303,9). Imported (301,8),(301,8),(303,9).",
+        "expected": {
+          "contribution": 75,
+          "hourly": 50,
+          "pilots": 20,
+          "proceed": false,
+          "missing": [
+            302
+          ],
+          "duplicate": [
+            301
+          ],
+          "wrong_year": [
+            301
+          ],
+          "launch": false
+        }
+      }
+    ],
+    "modes": [
+      {
+        "lanes": 1,
+        "full_gpu_resident": true,
+        "minimum_gpu_free_mib": 5688,
+        "warmup": {
+          "observed_wall_seconds": 2.605486,
+          "request_span_seconds": 2.349871,
+          "raw_makespan_seconds": 2.349871,
+          "summed_request_seconds": 2.349871,
+          "overlap_seconds": 0.0,
+          "aggregate_tokens_second_raw": 40.43,
+          "aggregate_tokens_second_observed": 36.46,
+          "fully_correct_tasks": 0,
+          "completed_tasks": 1,
+          "correct_tasks_per_minute_raw": 0.0,
+          "correct_tasks_per_minute_observed": 0.0,
+          "responses": [
+            {
+              "task": "W",
+              "eval_count": 95,
+              "eval_seconds": 1.96993,
+              "wall_seconds": 2.35,
+              "score": 6,
+              "max_score": 8,
+              "checks": {
+                "contribution": true,
+                "hourly": true,
+                "pilots": true,
+                "proceed": true,
+                "missing": false,
+                "duplicate": true,
+                "wrong_year": false,
+                "launch": true
+              },
+              "parsed": {
+                "contribution": 75,
+                "hourly": 50,
+                "pilots": 20,
+                "proceed": false,
+                "missing": [],
+                "duplicate": [
+                  301
+                ],
+                "wrong_year": [
+                  301,
+                  302
+                ],
+                "launch": false
+              },
+              "done_reason": "stop"
+            }
+          ]
+        },
+        "measured": {
+          "observed_wall_seconds": 5.049953,
+          "request_span_seconds": 4.788415,
+          "raw_makespan_seconds": 4.490234,
+          "summed_request_seconds": 4.490234,
+          "overlap_seconds": 0.0,
+          "aggregate_tokens_second_raw": 45.21,
+          "aggregate_tokens_second_observed": 40.2,
+          "fully_correct_tasks": 1,
+          "completed_tasks": 2,
+          "correct_tasks_per_minute_raw": 13.3623,
+          "correct_tasks_per_minute_observed": 11.8813,
+          "responses": [
+            {
+              "task": "A",
+              "eval_count": 101,
+              "eval_seconds": 2.052984,
+              "wall_seconds": 2.229,
+              "score": 8,
+              "max_score": 8,
+              "checks": {
+                "contribution": true,
+                "hourly": true,
+                "pilots": true,
+                "proceed": true,
+                "missing": true,
+                "duplicate": true,
+                "wrong_year": true,
+                "launch": true
+              },
+              "parsed": {
+                "contribution": 170.5,
+                "hourly": 68.2,
+                "pilots": 9,
+                "proceed": false,
+                "missing": [
+                  103
+                ],
+                "duplicate": [
+                  102
+                ],
+                "wrong_year": [
+                  104
+                ],
+                "launch": false
+              },
+              "done_reason": "stop"
+            },
+            {
+              "task": "B",
+              "eval_count": 102,
+              "eval_seconds": 2.092880999,
+              "wall_seconds": 2.262,
+              "score": 6,
+              "max_score": 8,
+              "checks": {
+                "contribution": true,
+                "hourly": true,
+                "pilots": true,
+                "proceed": true,
+                "missing": false,
+                "duplicate": true,
+                "wrong_year": false,
+                "launch": true
+              },
+              "parsed": {
+                "contribution": 192,
+                "hourly": 64,
+                "pilots": 8,
+                "proceed": false,
+                "missing": [],
+                "duplicate": [
+                  203
+                ],
+                "wrong_year": [
+                  201,
+                  204,
+                  205
+                ],
+                "launch": false
+              },
+              "done_reason": "stop"
+            }
+          ]
+        },
+        "teardown": {
+          "baseline_gpu_free_mib": 22636,
+          "restore_tolerance_mib": 512,
+          "gpu_restored": true,
+          "port_free": true,
+          "verified": true,
+          "gpu_after_free_mib": 22636,
+          "remaining_inference_process_count": 0
+        }
+      },
+      {
+        "lanes": 2,
+        "full_gpu_resident": true,
+        "minimum_gpu_free_mib": 5262,
+        "warmup": {
+          "observed_wall_seconds": 2.282477,
+          "request_span_seconds": 2.255045,
+          "raw_makespan_seconds": 2.255045,
+          "summed_request_seconds": 2.255045,
+          "overlap_seconds": 0.0,
+          "aggregate_tokens_second_raw": 42.13,
+          "aggregate_tokens_second_observed": 41.62,
+          "fully_correct_tasks": 0,
+          "completed_tasks": 1,
+          "correct_tasks_per_minute_raw": 0.0,
+          "correct_tasks_per_minute_observed": 0.0,
+          "responses": [
+            {
+              "task": "W",
+              "eval_count": 95,
+              "eval_seconds": 1.954644,
+              "wall_seconds": 2.255,
+              "score": 6,
+              "max_score": 8,
+              "checks": {
+                "contribution": true,
+                "hourly": true,
+                "pilots": true,
+                "proceed": true,
+                "missing": false,
+                "duplicate": true,
+                "wrong_year": false,
+                "launch": true
+              },
+              "parsed": {
+                "contribution": 75,
+                "hourly": 50,
+                "pilots": 20,
+                "proceed": false,
+                "missing": [],
+                "duplicate": [
+                  301
+                ],
+                "wrong_year": [
+                  301,
+                  302
+                ],
+                "launch": false
+              },
+              "done_reason": "stop"
+            }
+          ]
+        },
+        "measured": {
+          "observed_wall_seconds": 2.850914,
+          "request_span_seconds": 2.601496,
+          "raw_makespan_seconds": 2.601496,
+          "summed_request_seconds": 5.180403,
+          "overlap_seconds": 2.578907,
+          "aggregate_tokens_second_raw": 78.03,
+          "aggregate_tokens_second_observed": 71.21,
+          "fully_correct_tasks": 1,
+          "completed_tasks": 2,
+          "correct_tasks_per_minute_raw": 23.0637,
+          "correct_tasks_per_minute_observed": 21.0459,
+          "responses": [
+            {
+              "task": "A",
+              "eval_count": 101,
+              "eval_seconds": 2.31567,
+              "wall_seconds": 2.579,
+              "score": 8,
+              "max_score": 8,
+              "checks": {
+                "contribution": true,
+                "hourly": true,
+                "pilots": true,
+                "proceed": true,
+                "missing": true,
+                "duplicate": true,
+                "wrong_year": true,
+                "launch": true
+              },
+              "parsed": {
+                "contribution": 170.5,
+                "hourly": 68.2,
+                "pilots": 9,
+                "proceed": false,
+                "missing": [
+                  103
+                ],
+                "duplicate": [
+                  102
+                ],
+                "wrong_year": [
+                  104
+                ],
+                "launch": false
+              },
+              "done_reason": "stop"
+            },
+            {
+              "task": "B",
+              "eval_count": 102,
+              "eval_seconds": 2.33897,
+              "wall_seconds": 2.601,
+              "score": 6,
+              "max_score": 8,
+              "checks": {
+                "contribution": true,
+                "hourly": true,
+                "pilots": true,
+                "proceed": true,
+                "missing": false,
+                "duplicate": true,
+                "wrong_year": false,
+                "launch": true
+              },
+              "parsed": {
+                "contribution": 192,
+                "hourly": 64,
+                "pilots": 8,
+                "proceed": false,
+                "missing": [],
+                "duplicate": [
+                  203
+                ],
+                "wrong_year": [
+                  201,
+                  204,
+                  205
+                ],
+                "launch": false
+              },
+              "done_reason": "stop"
+            }
+          ]
+        },
+        "teardown": {
+          "baseline_gpu_free_mib": 22636,
+          "restore_tolerance_mib": 512,
+          "gpu_restored": true,
+          "port_free": true,
+          "verified": true,
+          "gpu_after_free_mib": 22636,
+          "remaining_inference_process_count": 0
+        }
+      }
+    ]
+  },
+  "direct_cuda": {
+    "source_receipt_sha256": "e9652fe0949eddb3ea2ddf4a9a5a318ce2f81d320a648380361fbee35fa141c6",
+    "status": "COMPATIBILITY_FIXTURE_PASS",
+    "fixture": "QA-01",
+    "device": "NVIDIA RTX 4090",
+    "backend_sha256": "c0e043194522ab33adeba827ff832d25e1bbed00b30cf905c4a62a28208549e3",
+    "backend_discovery_exit_code": 0,
+    "owned_process_handle_verified": true,
+    "unauthenticated_http_status": 401,
+    "ready_gpu_memory_free_mib": 7106,
+    "template_tokens": 169,
+    "answer": {
+      "parsed": {
+        "decision": "PASS",
+        "action": "NONE",
+        "evidence": [
+          "E1",
+          "E2"
+        ],
+        "value": ""
+      },
+      "checks": {
+        "decision": true,
+        "action": true,
+        "evidence": true,
+        "value": true
+      },
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 169,
+        "total_tokens": 217,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "fully_correct": true
+    },
+    "teardown": {
+      "baseline_gpu_free_mib": 22708,
+      "restore_tolerance_mib": 512,
+      "gpu_restored": true,
+      "port_free": true,
+      "verified": true,
+      "gpu_after_free_mib": 22708,
+      "remaining_inference_process_count": 0
+    },
+    "full_model_blob_rehash_performed": false
+  }
+}

@@ -32,3 +32,7 @@ The query ranks `release-checks.md` first and returns the two matching terms. Fi
 ## Restricted local browser worker
 
 [Engineering case study and reproducible fixture](browser-worker/README.md): AI-assisted, read-only LLM navigation with deterministic action admission, 13 policy tests, measured local-model results and a retained preflight failure.
+
+## Local inference engineering and evaluation
+
+[Case study and runnable offline admission policy](inference-runtime/README.md): measured Qwen 27B throughput on an RTX 4090, documented CUDA startup failures and recovery, 16 deterministic admission tests, synthetic benchmark evidence, and an explicit release gate. Experimental, not deployed.
